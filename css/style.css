@@ -1,0 +1,181 @@
+:root {
+    --color-aqua: #00d9d9;
+    --bg-header: #000;
+    --bg-footer: #222222;
+    --color-titulos: #000000;
+    --color-contenido: #2d2d2d;
+
+}
+
+body{
+	font-family: 'Raleway', sans-serif;
+	color: var(--color-text);
+	font-size: 15px;
+	line-height: 1.8;
+}
+
+.slides{padding: 0;}
+
+img{
+	max-width:100%;
+	display:block;
+}
+
+section{
+	padding:80px 0;
+}
+
+h1,h2,h3,h4,h5,h6,
+.navbar{
+	font-family: 'Montserrat', sans-serif;
+}
+header {
+   
+    background-color: var(--bg-header); 
+    padding: 20px 0;
+}
+
+footer {
+   
+    background-color: var(--bg-footer); 
+    color: #888;
+    padding: 30px 0;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+footer p span {
+    color: var(--color-aqua);
+}
+
+footer #copy {
+    padding: 20px 0;
+    margin-top: 5%;
+    color: #fff;
+    border-top: 1px dashed rgba(255, 255, 255, 0.15);
+}
+
+.footer{
+	padding:70px 0 20px;
+}
+
+.footer h3{
+	font-size:24px;
+	margin-bottom:20px;
+}
+
+
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #ffffff;
+    border: 2px solid var(--color-aqua);
+    color: var(--color-aqua);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-size: 1.8rem;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .icon-circle {
+    background-color: var(--color-aqua);
+    color: #ffffff;
+}
+
+.service-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-titulos);
+}
+
+.about h2{
+	font-size:42px;
+}
+
+.subtitle{
+	font-style:italic;
+	color:#999;
+	margin-bottom:25px;
+}
+
+.about img{
+	border-radius:4px;
+}
+.about .subtitle {
+    color: var(--color-aqua);
+    font-size: 1.1rem;
+}
+
+
+.about-image-wrapper {
+    border-left: 5px solid var(--color-aqua);
+    padding-left: 15px;
+}
+
+
+.section-title h2 {
+    font-weight: 700;
+    color: var(--color-titulos);
+}
+
+.section-title .subtitle {
+    color: var(--color-aqua);
+}
+
+.divider {
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-aqua);
+}
+
+.doctor-card h3 {
+    color: var(--color-titulos);
+}
+
+.doctor-card p {
+    font-weight: 700;
+	font-style:italic;
+}
+
+
+.doctor-card h3{
+	font-size:18px;
+	margin-top:20px;
+	margin-bottom:5px;
+	
+}
+
+.doctor-card p{
+	margin:0;
+}
+
+.testimonials {
+    background-color: #f9f9f9; 
+}
+
+.testimonial-text {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--color-contenido);
+}
+
+.testimonial-icon {
+    font-size: 2rem;
+    color: #ccc;
+}
+
+.testimonial-author {
+    font-family: var(--font-titles);
+    color: var(--color-titulos);
+    letter-spacing: 1px;
+}
+
+.stars {
+    color: #ffcc00;
+    font-size: 0.9rem;
+}
